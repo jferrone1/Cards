@@ -1,0 +1,8 @@
+{
+  "name": "Card Trick Tracker",
+  "description": "A premium, fully featured notebook and repository for magicians to document, categorize, analyze, and film card magic tricks, equipped with an AI Sleight Assistant.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
